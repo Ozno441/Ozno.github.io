@@ -23,6 +23,7 @@
             background: var(--bg);
             color: var(--text-main);
             height: 100vh;
+            height: 100dvh;
             overflow: hidden;
             display: flex;
             align-items: center;
@@ -32,6 +33,7 @@
         .deck {
             width: 100vw;
             height: 100vh;
+            height: 100dvh;
             max-width: 1200px;
             max-height: 720px;
             position: relative;
@@ -208,11 +210,15 @@
         button:hover { background: #e2e8f0; }
 
         @media (max-width: 768px) {
-            .slide { padding: 28px 22px 64px; overflow-y: auto; justify-content: flex-start; }
-            h1 { font-size: 1.7rem; }
-            h2 { font-size: 1.35rem; }
-            p, li { font-size: 0.98rem; }
+            .slide { padding: 24px 18px 72px; overflow-y: auto; justify-content: flex-start; }
+            h1 { font-size: 1.6rem; }
+            h2 { font-size: 1.3rem; }
+            p, li { font-size: 0.95rem; }
             .grid-2, .grid-3 { grid-template-columns: 1fr; }
+            .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+            table { font-size: 0.85rem; min-width: 480px; }
+            .controls { left: 16px; right: 16px; bottom: 12px; font-size: 0.8rem; }
+            button { padding: 8px 12px; font-size: 0.85rem; }
         }
     </style>
 </head>
@@ -288,6 +294,7 @@
         <section class="slide">
             <div class="slide-tag">03 / 欄位價值</div>
             <h2>數據集中的哪些欄位對期末報告有幫助？</h2>
+            <div class="table-wrap">
             <table>
                 <thead>
                     <tr>
@@ -339,6 +346,7 @@
                     </tr>
                 </tbody>
             </table>
+            </div>
         </section>
 
         <div class="controls">
